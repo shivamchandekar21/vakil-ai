@@ -12,7 +12,7 @@
 
 **Ask any question about Indian law and get instant, AI-powered answers backed by real legal sections.**
 
-[Live Demo](#) · [Report Bug](../../issues) · [Request Feature](../../issues)
+[Live Demo](https://vakil-ai-three.vercel.app/) · [Report Bug](../../issues) · [Request Feature](../../issues)
 
 </div>
 
