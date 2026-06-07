@@ -34,3 +34,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ── Project-specific ignores ──────────────────
+# Debug & test scripts (not part of the product)
+check-db.mjs
+list-models.mjs
+test-*.mjs
+
+# Internal dev guides
+FORWARD_CHAINING_GUIDE.md
+FORWARD_CHAINING_SUMMARY.md
+INFERENCE_ENGINE_GUIDE.md
+INTEGRATION_GUIDE.md
+QUICKSTART.md
+
+# IDE
+.vscode/
+.idea/
